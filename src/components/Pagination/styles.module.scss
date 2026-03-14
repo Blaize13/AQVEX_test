@@ -1,0 +1,42 @@
+.paginationWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 32px;
+  margin-bottom: 68px;
+  gap: 12px;
+}
+
+.pages {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.pageBlock {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.pageBlock.active {
+  border: 2px solid #43a0fd;
+}
+
+.pageBlock.dots {
+  cursor: default;
+  border: none;
+}
+
+.arrow {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}

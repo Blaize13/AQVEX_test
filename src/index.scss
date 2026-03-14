@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+// This one too thin to use it as a font-family, because of I will use the font-family: Arial, sans-serif;
+
+// font-family: 'Klein Trial', sans-serif;
+
+// This only works like bold, but it is the only way to use the font without purchasing it
+
+// @font-face {
+//   font-family: 'Klein Trial', sans-serif;
+//   src: url('./fonts/Klein.woff2') format('woff2');
+//   font-weight: normal;
+//   font-style: normal;
+// }

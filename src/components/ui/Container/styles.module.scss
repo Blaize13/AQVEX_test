@@ -1,0 +1,21 @@
+.container {
+  width: 1450px;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+
+
+    @media (max-width: 1540px) {
+    max-width: 1140px;
+  }
+
+  @media (max-width: 1130px) {
+    max-width: 720px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 400px;
+  }
+}
